@@ -1,0 +1,64 @@
+{
+  "Romantic Comedys": [
+    {
+      "Title": "10 Things I Hate About You",
+      "Director": "Gil Junger",
+      "Rating": "PG-13",
+      "Year": "1999"
+    },
+    {
+      "Title": "Notting Hill",
+      "Director": "Roger Michell",
+      "Rating": "PG-13",
+      "Year": "1999"
+    },
+    {
+      "Title": "Crazy Rich Asians",
+      "Director": "Jon M. Chu",
+      "Rating": "PG-13",
+      "Year": "2018"
+    },
+    {
+      "Title": "To All the Boys I’ve Loved Before",
+      "Director": "Susan Johnson",
+      "Rating": "TV-14",
+      "Year": "2018"
+    },
+    {
+      "Title": "The Proposal",
+      "Director": "Anne Fletcher",
+      "Rating": "PG-13",
+      "Year": "2009"
+    },
+    {
+      "Title": "Dilwale Dulhania Le Jayenge",
+      "Director": "Aditya Chopra",
+      "Rating": "PG",
+      "Year": "1995"
+    },
+    {
+      "Title": "Jab We Met",
+      "Director": "Imtiaz Ali",
+      "Rating": "PG",
+      "Year": "2007"
+    },
+    {
+      "Title": "Bareilly Ki Barfi",
+      "Director": "Ashwiny Iyer Tiwari",
+      "Rating": "PG",
+      "Year": "2017"
+    },
+    {
+      "Title": "Band Baaja Baaraat",
+      "Director": "Aditya Chopra",
+      "Rating": "PG",
+      "Year": "2010"
+    },
+    {
+      "Title": "Hum Tum",
+      "Director": "Kunal Kohli",
+      "Rating": "PG",
+      "Year": "2004"
+    }
+  ]
+}

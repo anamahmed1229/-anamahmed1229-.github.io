@@ -1,0 +1,76 @@
+<!DOCTYPE HTML>  
+<html>  
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="table_style.css">
+        <title>Anam Ahmed's Homepage</title>
+
+        <!-- Google Fonts: Raleway -->
+        <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+
+        <style>
+          /* Fade-in animation for the whole body */
+          @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+
+          /* Slide down animation for navbar */
+          @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+
+          /* Animate the body on page load */
+          body {
+            animation: fadeIn 1s ease forwards;
+          }
+
+          /* Animate the navbar on page load */
+          nav#mainNav {
+            animation: slideDown 1s ease forwards;
+          }
+
+          /* Apply Raleway font to Bio section */
+          section {
+            font-family: 'Raleway', sans-serif;
+          }
+        </style>
+    </head>
+    <body>  
+        <!---Navigation--->
+        <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html">Anam's Webpage</a>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="./list.html">List</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Header Section -->
+        <header class="masthead bg-primary text-white text-center">
+            <div class="container d-flex align-items-center flex-column">
+                <h1 class="masthead-heading text-uppercase mb-0">Anam Ahmed</h1>
+                <div class="divider-custom divider-light">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <p class="masthead-subheading font-weight-light mb-0">MIMS Student at UC Berkeley</p>
+            </div>
+        </header>
+
+        <!-- Bio Section -->
+        <section class="text-center py-5">
+            <div class="container">
+                <div class="mx-auto p-0" style="max-width: 800px; font-size: 1.5rem; line-height: 1.8; color: black;">
+                    <p class="mb-0">
+                        Hello! My name is Anam Ahmed and I'm a first-year MIMS student at UC Berkeley.
+                        I also completed my undergraduate degree at Berkeley, where I majored in English.
+                        I'm passionate about the intersection of information, design, and accessibility.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>
